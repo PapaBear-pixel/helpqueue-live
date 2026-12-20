@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1220; color: #eef0ff; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 2.4rem; margin-bottom: 8px; }
+.card, .ticket { background: #1a1e33; border: 1px solid #2c3157; border-radius: 14px; padding: 18px; margin: 16px 0; }
+input, textarea, select { width: 100%; padding: 10px; margin: 6px 0 12px; border-radius: 8px; border: 1px solid #3a3f6b; background: #12152a; color: inherit; }
+button { background: #6c5cff; color: white; border: 0; padding: 10px 16px; border-radius: 8px; cursor: pointer; margin-right: 8px; }
+button.ghost { background: transparent; border: 1px solid #3a3f6b; color: inherit; }
+.badge.live { color: #7dffa8; } .badge.demo { color: #ffd479; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.stats div { background: #1a1e33; border-radius: 12px; padding: 14px; text-align: center; }
+.stats strong { display: block; font-size: 1.6rem; } .stats span { opacity: .75; font-size: .85rem; }
+.ticket { display: flex; justify-content: space-between; gap: 16px; }
+.ticket.resolved { opacity: .55; } .status { text-transform: uppercase; font-size: .72rem; letter-spacing: .06em; }
+.row { display: flex; align-items: start; } footer { opacity: .7; margin-top: 32px; font-size: .9rem; }
+@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } .ticket { flex-direction: column; } }
