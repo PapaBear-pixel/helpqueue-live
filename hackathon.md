@@ -6,7 +6,7 @@
 - **Live app:** https://papabear-pixel.github.io/helpqueue-live/
 - **Repo:** https://github.com/PapaBear-pixel/helpqueue-live
 - **Frontend:** GitHub Pages (gh-pages branch)
-- **Convex deployment:** https://neat-jellyfish-359.convex.cloud (temporary agent-provisioned dev deployment, project agent-project-7e9757e5; claim pending, stops after 1 day unclaimed, deleted 2026-12-25)
+- **Convex deployment:** https://neat-jellyfish-359.convex.cloud (claimed into Peter's free Convex account 2026-12-20)
 - **Components:** none
 - **Partner stack:** convex, sentry
 - **Convex features:** schema, indexes, queries, mutations, realtime queries
@@ -18,7 +18,7 @@
 ## Partner evidence
 
 - **Convex:** schema with indexes, queries and mutations, realtime useQuery in the client (`convex/schema.ts`, `convex/tickets.ts`, `src/App.tsx`, `src/main.tsx`)
-- **Sentry:** error/glitch capture in the client, active only when a public DSN is configured (`src/sentry.ts`, `src/App.tsx`); DSN pending, not live in the deployed build yet
+- **Sentry:** error/glitch capture live in deployed build, public client DSN via `VITE_SENTRY_DSN` in `.env.production`, badge "Sentry monitoring on" (`src/sentry.ts`, `src/App.tsx`)
 
 ## Log
 
@@ -41,3 +41,10 @@ https://papabear-pixel.github.io/helpqueue-live/. Sentry DSN still pending, so
 Sentry capture is wired but not active in the deployed build. Convex project
 claim into a free account still pending; temporary deployment stops after 1 day
 unclaimed and is deleted 2026-12-25.
+
+### 2026-12-20 - Convex claimed + Sentry live
+
+Convex project claimed into Peter's free account (expiry removed). Sentry free
+React project created; public DSN configured, frontend rebuilt and redeployed
+to GitHub Pages with Convex URL + Sentry DSN; badge reads "Sentry monitoring on".
+Partner stack Convex + Sentry both live. See BUILD_LOG.md.

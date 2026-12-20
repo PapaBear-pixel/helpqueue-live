@@ -20,14 +20,13 @@ mutations) and **Sentry** (error/glitch monitoring, a Build Break partner).
 
 - **Live:** https://papabear-pixel.github.io/helpqueue-live/ (GitHub Pages)
 - **Repo:** https://github.com/PapaBear-pixel/helpqueue-live
-- **Convex deployment:** https://neat-jellyfish-359.convex.cloud — a temporary
-  agent-provisioned dev deployment (project `agent-project-7e9757e5`). It stops
-  after 1 day unless claimed into a free Convex account; unclaimed it is deleted
-  at expiry on 2026-12-25. Claim pending.
+- **Convex deployment:** https://neat-jellyfish-359.convex.cloud — claimed into
+  Peter's free Convex account on 2026-12-20 (temporary expiry removed).
 - Tests and production build pass (see below).
-- **Sentry is wired in code but off by default** until `VITE_SENTRY_DSN` is set.
-  The deployed build has no DSN yet, so Sentry is **not** live. The UI says so
-  plainly and never claims a report was sent when it was not.
+- **Sentry is live** in the deployed build: public client DSN set via
+  `VITE_SENTRY_DSN` in `.env.production`, header badge reads
+  "Sentry monitoring on", and "Report a glitch" sends `Sentry.captureMessage`
+  as well as logging in Convex.
 
 ## Run locally
 
@@ -45,9 +44,9 @@ functions pushed with `npx convex deploy`. Frontend built with
 `VITE_CONVEX_URL=https://neat-jellyfish-359.convex.cloud` and
 `VITE_BASE=/helpqueue-live/`, published to GitHub Pages from the `gh-pages` branch.
 
-Still to do: claim the Convex project into a free account (stops after 1 day
-unclaimed, deleted 2026-12-25), create a free Sentry project and rebuild with
-`VITE_SENTRY_DSN` set, then verify the badge reads "Sentry monitoring on".
+Convex project claimed 2026-12-20. Sentry free React project created and
+frontend rebuilt/redeployed with `VITE_SENTRY_DSN` set (public client DSN in
+`.env.production`); badge verified "Sentry monitoring on" in the live build.
 
 ## Run it yourself (free tiers, no paid services)
 
